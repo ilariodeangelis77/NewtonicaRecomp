@@ -1,0 +1,34 @@
+# --- game data: never commit anything from the original game ---
+*.ipa
+extracted/
+**/assets/
+iTunesArtwork*
+*.caf
+*.png
+!port/res/*.png
+!docs/images/*.png
+
+# --- reverse-engineering outputs (private) ---
+re/
+analysis/
+_ext/
+patches/
+
+# --- build outputs ---
+port/build*/
+build*/
+dist/
+__pycache__/
+*.pyc
+
+# --- test / runtime leftovers ---
+*.log
+*.bmp
+*.ppm
+frames/
+data/
+portable.txt
+
+# --- private development notes ---
+PLAN.md
+PROGRESS.md
