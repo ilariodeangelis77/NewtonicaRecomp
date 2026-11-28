@@ -1,11 +1,12 @@
-Newtonica PC {version} - personal fan port (Windows x64)
-====================================================
+Newtonica Recomp {version} - unofficial fan port (Windows x64)
+==========================================================
 
-Unofficial PC version of Newtonica (Field System, 2008, iPhone). For personal use only:
-do not redistribute this package.
+Unofficial PC version of Newtonica (Field System, 2008, iPhone), for preservation. Not affiliated
+with or endorsed by Field System. Source: https://github.com/ilariodeangelis77/NewtonicaRecomp
 
 NO GAME FILES ARE INCLUDED. You need your own copy of the iPhone app (an .ipa file or the
-newtonica.app folder). On first start the images and sounds are imported from it.
+newtonica.app folder). On first start its images, sounds and data tables are imported from it
+(App Store encrypted copies work).
 
 How to use
 ----------

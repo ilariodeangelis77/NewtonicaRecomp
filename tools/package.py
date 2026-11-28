@@ -157,7 +157,9 @@ def main():
             todo.append(d)
     lic = os.path.join(stage, "LICENSES")
     os.makedirs(lic)
-    for p, n in [(os.path.join(mingw, "share", "licenses", "SDL3", "LICENSE.txt"), "SDL3.txt")]:
+    for p, n in [(os.path.join(mingw, "share", "licenses", "SDL3", "LICENSE.txt"), "SDL3.txt"),
+                 (os.path.join(ROOT, "LICENSE"), "NewtonicaRecomp.txt"),
+                 (os.path.join(ROOT, "THIRD_PARTY_LICENSES.md"), "THIRD_PARTY_LICENSES.md")]:
         if os.path.exists(p):
             shutil.copy2(p, os.path.join(lic, n))
     with open(os.path.join(stage, "README.txt"), "w", encoding="utf-8", newline="\r\n") as f:

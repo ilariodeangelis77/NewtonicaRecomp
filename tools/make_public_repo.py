@@ -54,6 +54,7 @@ EXEMPT = [
     ("port/third_party/**", 4, "drive-letter examples in upstream comments"),
     ("port/src/launcher/Gallery.cpp", 4, "fake example paths shown in the UI gallery"),
     ("LICENSE", 2, "the author's name in the copyright line"),
+    ("docs/README_DIST.txt", 2, "the project's GitHub URL (user name)"),
     ("port/res/fonts/*", 3, "font author e-mail in the OFL text"),
 ]
 TEXT_EXT = {".cpp", ".h", ".hpp", ".c", ".inc", ".py", ".java", ".md", ".txt", ".json", ".yml", ".yaml",
@@ -165,7 +166,7 @@ def main():
         print("nothing to commit")
         return 0
     has_head = git("rev-parse", "--verify", "HEAD").returncode == 0
-    msg = "Update public tree" if has_head else "Initial public release 0.9.0"
+    msg = "Update public tree" if has_head else "Initial public release"
     r = git("commit", "-q", "-m", msg)
     print("committed:" if r.returncode == 0 else "commit failed:", git("log", "-1", "--format=%h %s").stdout.strip()
           if r.returncode == 0 else r.stderr.strip())
